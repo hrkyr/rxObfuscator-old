@@ -7,6 +7,8 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using dnlib.DotNet;
+
 
 namespace rxObfuscator
 {
@@ -16,5 +18,22 @@ namespace rxObfuscator
         {
             InitializeComponent();
         }
+
+        private void SelectFile_Click(object sender, EventArgs e)
+        {
+            OpenFileDialog file = new OpenFileDialog(); //create object
+            file.Filter = "Exe Files (.exe)|*.exe"; //define filter
+            file.ShowDialog(); //show dialog
+            MessageBox.Show(file.FileName);
+            ModuleDefMD module = ModuleDefMD.Load(file.FileName);
+            Execute(module);
+            module.Write(Environment.CurrentDirectory + @"\protected.exe");
+        }
+
+        private static void Execute(ModuleDefMD module)
+        {
+
+        }
+
     }
 }
