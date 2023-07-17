@@ -52,5 +52,29 @@ namespace rxObfuscator.Obfuscation.Utility
             }
             return true;
         }
+
+        public bool analyzeEvent(EventDef @event)
+        {
+            if (@event.IsRuntimeSpecialName) 
+            {
+                return false; 
+            }
+
+            if(@event.IsEmpty)
+            {
+                return false;   
+            }
+            return true;
+        }
+
+        public bool analyzeAssembly(AssemblyDef assembly)
+        {
+            if(assembly.IsProcessorArchitectureNoPlatform)
+            {
+                return false;
+            }
+            return true;
+        }
+        
     }
 }

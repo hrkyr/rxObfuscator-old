@@ -26,6 +26,11 @@ namespace rxObfuscator.Obfuscation.Protections
                         para.Name = RandomString();
                 }
 
+                foreach (var @event in type.Events)
+                {
+                    if (analyzer.analyzeEvent(@event))
+                        @event.Name = RandomString();
+                }
 
                 foreach (var property in type.Properties)
                 {
@@ -37,6 +42,8 @@ namespace rxObfuscator.Obfuscation.Protections
                     if (analyzer.AnalyzeField(field))
                         field.Name = RandomString();
                 }
+
+                
             }
         }
     }

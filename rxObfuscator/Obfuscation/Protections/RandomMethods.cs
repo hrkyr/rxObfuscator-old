@@ -21,9 +21,7 @@ namespace rxObfuscator.Obfuscation.Protections
             }
         }
 
-        /// <summary>
-        /// We are making the return value for the randomly generated method. The return value can be an Integer, a Double or a String.
-        /// </summary>
+        
         private static MethodDef CreateReturnMethodDef(object value, MethodDef source_method)
         {
             CorLibTypeSig corlib = null;

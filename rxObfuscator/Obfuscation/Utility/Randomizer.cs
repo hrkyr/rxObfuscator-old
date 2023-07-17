@@ -11,8 +11,8 @@ namespace rxObfuscator.Obfuscation.Utility
     {
         public static string RandomString()
         {
-            const string chars = "ABCD1234";
-            return new string(Enumerable.Repeat(chars, 10)
+            const string chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789АаБбᯂВвᯂГгДдЕеЁёЖжЗзИиЙйКкЛлМмНнОоПпРрСсТтУуФфХхЦцЧчШшЩщЪъЫыЬьЭэЮюЯяΑαΒβΓγΔδΕεΖζΗηΘθΙιΚκΛλΜμΝνΞξΟοΠπΡρΣσςΤτΥυΦφΧχΨψΩω";
+            return new string(Enumerable.Repeat(chars, 30)
                 .Select(s => s[new Random(Guid.NewGuid().GetHashCode()).Next(s.Length)]).ToArray());
         }
 
