@@ -62,8 +62,10 @@
       <DependentUpon>Form1.cs</DependentUpon>
     </Compile>
     <Compile Include="Obfuscation\Protections\MetaStrip.cs" />
+    <Compile Include="Obfuscation\Protections\MethodProxy.cs" />
     <Compile Include="Obfuscation\Protections\RandomMethods.cs" />
     <Compile Include="Obfuscation\Protections\Renamer.cs" />
+    <Compile Include="Obfuscation\Protections\WatermarkAdder.cs" />
     <Compile Include="Obfuscation\Utility\Analyzer.cs" />
     <Compile Include="Obfuscation\Utility\Randomizer.cs" />
     <Compile Include="Program.cs" />

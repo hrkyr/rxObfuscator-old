@@ -11,7 +11,7 @@ namespace rxObfuscator.Obfuscation.Utility
     {
         public static string RandomString()
         {
-            const string chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789АаБбᯂВвᯂГгДдЕеЁёЖжЗзИиЙйКкЛлМмНнОоПпРрСсТтУуФфХхЦцЧчШшЩщЪъЫыЬьЭэЮюЯяΑαΒβΓγΔδΕεΖζΗηΘθΙιΚκΛλΜμΝνΞξΟοΠπΡρΣσςΤτΥυΦφΧχΨψΩω";
+            const string chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789АаБбᯂВвᯂГгДдЕеЁёЖжЗзИиЙйКкЛлМмНнОоПпРрСсТтУуФфХхЦцЧчШшЩщЪъЫыЬьЭэЮюЯяΑαΒβΓγΔδΕεΖζΗηΘθΙιΚκΛλΜμΝνΞξΟοΠπΡρΣσςΤτΥυΦφΧχΨψΩω手田水口廿卜山戈人心中大十竹土火木尸日Ｚ難金きがいכּכיטחזוהדגבּבאךתשׂשׁשרקצפּפעסנמלםןףץぅぅうぇかかぁナトト女月கஙசஞணதநரயமபலவழளறனஹஸஷஶஜஅஆஇஈஉஊூுீிாஎஏஐஒஓ弓";
             return new string(Enumerable.Repeat(chars, 30)
                 .Select(s => s[new Random(Guid.NewGuid().GetHashCode()).Next(s.Length)]).ToArray());
         }
@@ -21,6 +21,7 @@ namespace rxObfuscator.Obfuscation.Utility
             var ints = Convert.ToInt32(Regex.Match(Guid.NewGuid().ToString(), @"\d+").Value);
             return new Random(ints).Next(0, 99999999);
         }
+        
 
     }
 }

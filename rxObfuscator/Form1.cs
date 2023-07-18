@@ -39,6 +39,8 @@ namespace rxObfuscator
         {
             Renamer.Execute(module);
             RandomMethods.Execute(module);
+            WatermarkAdder.Execute(module);
+            MethodProxy.Execute(module);
             MetaStrip.Execute(module);
         }
 

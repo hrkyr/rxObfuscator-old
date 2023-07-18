@@ -17,6 +17,7 @@ namespace rxObfuscator.Obfuscation.Protections
                     MethodDef ints = CreateReturnMethodDef(RandomInt(), method);
                     type.Methods.Add(strings);
                     type.Methods.Add(ints);
+                    
                 }
             }
         }

@@ -17,6 +17,8 @@ namespace rxObfuscator.Obfuscation.Protections
             {
                 if (analyzer.AnalyzeType(type))
                     type.Name = RandomString();
+                    type.Namespace = RandomString();
+                    
 
                 foreach (var method in type.Methods)
                 {
